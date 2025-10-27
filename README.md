@@ -1,3 +1,3 @@
-<img width="838" height="829" alt="image" src="https://github.com/user-attachments/assets/538b9246-83d2-49e6-a23a-c7789476d217" />
+<img width="526" height="463" alt="image" src="https://github.com/user-attachments/assets/c066d579-553b-4f5a-9046-bcc211f54024" />
 
-# me. ok..?.. tthis is me chat (i have more images)
+# ME AND MY GF!!!!
